@@ -1,0 +1,42 @@
+# Core Temporal
+temporalio>=1.6.0
+temporalio[opentelemetry]>=1.6.0
+
+# FastAPI & Web
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Database
+pyodbc>=5.0.0
+SQLAlchemy>=2.0.25
+alembic>=1.13.0
+
+# Data Processing & File Generation
+pandas>=2.1.4
+openpyxl>=3.1.2
+xlsxwriter>=3.1.9
+reportlab>=4.0.8
+
+# Email
+aiosmtplib>=3.0.1
+email-validator>=2.1.0
+
+# Encryption & Security
+cryptography>=41.0.7
+
+# Utilities
+python-dotenv>=1.0.0
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Logging & Monitoring
+structlog>=24.1.0
+opentelemetry-api>=1.22.0
+opentelemetry-sdk>=1.22.0
+
+# Testing (optional)
+pytest>=7.4.3
+pytest-asyncio>=0.23.2
+httpx>=0.26.0

@@ -1,0 +1,3 @@
+@echo off
+echo Starting Report Config API...
+python main.py

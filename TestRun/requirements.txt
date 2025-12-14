@@ -1,0 +1,20 @@
+# Temporal workflow dependencies
+temporalio>=1.4.0
+
+# Database dependencies
+SQLAlchemy>=2.0.0
+pyodbc>=5.0.0
+
+# Data processing
+pandas>=2.0.0
+
+# Configuration
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+
+# Logging
+structlog>=23.1.0
+
+# Encryption
+cryptography>=41.0.0
